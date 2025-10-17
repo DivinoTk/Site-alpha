@@ -1,0 +1,61 @@
+/* Estilos comuns para páginas de planos (planos30/60/120) */
+:root{
+  --plan-accent-1: #0ea5a3;
+  --plan-accent-2: #06b6d4;
+  --card-bg: rgba(255,255,255,0.02);
+  --card-border: rgba(255,255,255,0.03);
+  --card-shadow: 0 6px 18px rgba(2,6,23,0.6);
+}
+
+/* Badge principal dos nomes (Doador / Mestre / etc) */
+.nome{
+  display:inline-block;
+  padding:8px 14px;
+  box-shadow:var(--card-shadow);
+  margin-bottom:18px;
+  background: linear-gradient(90deg,var(--plan-accent-1),var(--plan-accent-2));
+  border-radius:999px;
+  font-size:0.95rem;
+  font-weight:700;
+  color:#fff;
+  border:1px solid rgba(255,255,255,0.06);
+}
+
+/* Painéis das funções no tabuleiro */
+.codoador,
+.codoador2,
+.coconstrutor,
+.comestre1,
+.comestre2,
+.cocentro{
+  background: var(--card-bg);
+  border:1px solid var(--card-border);
+  padding:12px;
+  border-radius:10px;
+  min-height:120px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  color:#eaf6ff;
+}
+
+/* Dashboard items (cartões superior) */
+.dashboard-item{
+  padding:14px;
+  border-radius:12px;
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.15));
+  border:1px solid rgba(255,255,255,0.04);
+  color:#fff;
+}
+
+/* Ajustes responsivos */
+@media (max-width:768px){
+  .grid-container-3{ display:flex; flex-direction:column; gap:16px; }
+  .codoador img, .codoador2 img, .coconstrutor img, .comestre1 img, .comestre2 img, .cocentro img{ max-width:110px }
+}
+
+/* Pequenas melhorias de tipografia e espaçamento */
+.background_tabuleiro h4{ color:#fff !important }
+.card-body{ position:relative }
+.participar{ bottom:10px }

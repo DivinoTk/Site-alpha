@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rede da Prosperidade — Participe com R$30</title>
+  <meta name="description" content="Com apenas R$30 você entra em uma rede de apoio mútuo. Transparência, comunidade e ciclos organizados." />
+  <link rel="icon" type="image/x-icon" href="https://i.ibb.co/Z5qnr3B/imagem-2025-10-10-163454570.png">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header class="navbar">
+      <div class="navbar-inner">
+        <a class="logo" href="#">
+          <img src="https://i.ibb.co/JWHdXvpw/22.png" alt="Rede da Prosperidade" />
+          <span class="brand">Rede da Prosperidade</span>
+        </a>
+        <nav class="nav" role="navigation" aria-label="Menu principal">
+          <ul>
+            <li><a href="#como">Como funciona</a></li>
+            <li><a href="#beneficios">Benefícios</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="login.html" class="btn btn-primary" id="btn-login">Login</a></li>
+            <li><a href="perfil.html" class="btn btn-primary" id="btn-perfil">Perfil</a></li>
+            
+          </ul>
+        </nav>
+        <button id="btn-menu" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+          <span class="hamburger"></span>
+        </button>
+      </div>
+      <div id="mobile-menu" class="mobile-menu" hidden>
+        <ul>
+          <li><a href="#como">Como funciona</a></li>
+          <li><a href="#beneficios">Benefícios</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="login.html" class="btn btn-primary">Login</a></li>
+          <li><a href="perfil.html" class="btn btn-primary">Perfil</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <section id="hero" class="hero">
+  <div class="hero-content">
+    <h1>
+      Com apenas <span class="highlight">R$ 30,00</span>, você ajuda famílias<br>
+      e também pode ser ajudado.
+    </h1>
+    <p class="lead">
+      Uma comunidade de prosperidade que organiza ciclos de <strong>ajuda mútua</strong>,
+      com <strong>regras públicas</strong> e <strong>confirmações oficiais</strong>.
+    </p>
+
+    <ul class="hero-features">
+      <li>💎 Transparência</li>
+      <li>🤝 Comunidade</li>
+      <li>💸 Baixa entrada</li>
+      <li>⚡ Ajuda rápida</li>
+    </ul>
+
+    <div class="hero-buttons">
+      <a href="login.html" class="btn btn-primary" id="btn-entrar-agora">Entrar Agora</a>
+      <a href="#como" class="btn btn-outline">Como Funciona</a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <img src="https://i.ibb.co/20MwK95t/REDE-DA-PROSPERIDADE.png"
+         alt="Ilustração de pessoas unidas em comunidade" />
+  </div>
+</section>
+
+<style>
+  /* ======== HERO SECTION ======== */
+  #hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 6rem 10%;
+    background: radial-gradient(circle at top, #001, #000);
+    color: #fff;
+    overflow: hidden;
+    position: relative;
+  }
+
+  #hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(0,255,150,0.07), transparent 70%);
+    animation: rotateGlow 20s linear infinite;
+  }
+
+  .hero-content {
+    flex: 1;
+    min-width: 300px;
+    z-index: 2;
+    animation: fadeInLeft 1.2s ease;
+  }
+
+  .hero-content h1 {
+    font-size: 2.6rem;
+    line-height: 1.3;
+    font-weight: 700;
+    margin-bottom: 1.2rem;
+    color: #fff;
+    text-shadow: 0 0 15px rgba(0, 255, 150, 0.2);
+  }
+
+  .hero-content .highlight {
+    color: #00ffaa;
+    text-shadow: 0 0 15px #00ffaa, 0 0 25px #00ccff;
+  }
+
+  .lead {
+    color: #ccc;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+  }
+
+  .hero-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2rem;
+    list-style: none;
+    color: #00e6ff;
+    margin-bottom: 2.5rem;
+    font-weight: 500;
+    text-shadow: 0 0 8px #00ccff;
+  }
+
+  /* ======== BOTÕES ======== */
+  .hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .btn {
+    padding: 0.9rem 2rem;
+    border-radius: 8px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+  }
+
+  .btn-primary {
+    background: linear-gradient(90deg, #00ffaa, #00ccff);
+    color: #000;
+    box-shadow: 0 0 15px #00ffaa, 0 0 25px #00ccff;
+  }
+
+  .btn-primary:hover {
+    background: linear-gradient(90deg, #00ccff, #00ffaa);
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #00ffaa, 0 0 40px #00ccff;
+  }
+
+  .btn-outline {
+    background: transparent;
+    border: 2px solid #00ffaa;
+    color: #00ffaa;
+    text-shadow: 0 0 8px #00ffaa;
+  }
+
+  .btn-outline:hover {
+    background: rgba(0,255,150,0.1);
+    color: #00ccff;
+    border-color: #00ccff;
+    box-shadow: 0 0 20px #00ccff;
+  }
+
+  /* ======== IMAGEM ======== */
+  .hero-visual {
+    flex: 1;
+    min-width: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+    animation: fadeInRight 1.5s ease;
+  }
+
+  .hero-visual img {
+    width: 100%;
+    max-width: 420px;
+    filter: drop-shadow(0 0 20px rgba(0, 255, 255, 0.4));
+    transition: transform 0.6s ease;
+  }
+
+  .hero-visual img:hover {
+    transform: scale(1.05) rotate(2deg);
+  }
+
+  /* ======== ANIMAÇÕES ======== */
+  @keyframes rotateGlow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  @keyframes fadeInLeft {
+    from { opacity: 0; transform: translateX(-40px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+
+  @keyframes fadeInRight {
+    from { opacity: 0; transform: translateX(40px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+
+  /* ======== RESPONSIVIDADE ======== */
+  @media (max-width: 900px) {
+    #hero {
+      flex-direction: column;
+      text-align: center;
+      padding: 4rem 2rem;
+    }
+
+    .hero-content {
+      animation: fadeInUp 1.2s ease;
+    }
+
+    .hero-content h1 {
+      font-size: 2rem;
+    }
+
+    .hero-visual img {
+      max-width: 300px;
+    }
+  }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+
+
+    <section id="como" class="section alt">
+  <h2 class="subtitle"> Como Funciona</h2>
+  
+  <div class="cards-grid">
+    <div class="feature-card">
+      <div class="icon">💰</div>
+      <h3>Você faz uma doação inicial</h3>
+      <p>Contribua com um valor simbólico (ex: R$ 30) para participar do ciclo de prosperidade.</p>
+    </div>
+
+    <div class="feature-card">
+      <div class="icon">🤝</div>
+      <h3>Outras pessoas doam para você</h3>
+      <p>Quando chega sua vez no ciclo, outros participantes contribuem diretamente para você.</p>
+    </div>
+
+    <div class="feature-card">
+      <div class="icon">🔁</div>
+      <h3>O ciclo se renova</h3>
+      <p>O processo se repete, promovendo colaboração e prosperidade contínua.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* ======== SEÇÃO COMO FUNCIONA ======== */
+  #como {
+    padding: 4rem 2rem;
+    background: radial-gradient(circle at top, #001, #000);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  #como::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(0, 255, 170, 0.05), transparent 70%);
+    animation: rotateGlow 12s linear infinite;
+  }
+
+  .subtitle {
+    color: #00ffaa;
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 2.5rem;
+    text-shadow: 0 0 15px #00ffaa, 0 0 30px #00ccff;
+    letter-spacing: 1px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    position: relative;
+    z-index: 2;
+  }
+
+  .feature-card {
+    background: rgba(0, 0, 0, 0.7);
+    border: 2px solid rgba(0, 255, 200, 0.4);
+    border-radius: 15px;
+    padding: 2rem 1.5rem;
+    box-shadow: 0 0 20px rgba(0, 255, 150, 0.2), inset 0 0 10px rgba(0, 255, 150, 0.15);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .feature-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 0 25px rgba(0, 255, 150, 0.5), 0 0 40px rgba(0, 200, 255, 0.4);
+    border-color: rgba(0, 255, 200, 0.7);
+  }
+
+  .feature-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(
+      from 0deg,
+      rgba(0, 255, 150, 0.15),
+      rgba(0, 255, 255, 0.15),
+      transparent 80%
+    );
+    transform: rotate(0deg);
+    animation: cardGlow 6s linear infinite;
+    z-index: 0;
+  }
+
+  .icon {
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+    color: #00ffaa;
+    text-shadow: 0 0 10px #00ffaa, 0 0 20px #00ccff;
+    z-index: 2;
+    position: relative;
+  }
+
+  .feature-card h3 {
+    color: #00e6ff;
+    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
+    text-shadow: 0 0 8px #00ccff;
+    z-index: 2;
+    position: relative;
+  }
+
+  .feature-card p {
+    color: #ccc;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    z-index: 2;
+    position: relative;
+  }
+
+  /* ======== ANIMAÇÕES ======== */
+  @keyframes cardGlow {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
+  @keyframes rotateGlow {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
+  /* ======== RESPONSIVIDADE ======== */
+  @media (max-width: 768px) {
+    .subtitle {
+      font-size: 1.8rem;
+    }
+  }
+</style>
+
+
+    <section id="beneficios" class="section">
+  <h2 class="subtitle"> Por que Participar</h2>
+  
+  <div class="benefits-grid">
+    <div class="benefit">
+      <div class="icon">🔍</div>
+      <h4>Transparência total</h4>
+      <p>Regras claras, visíveis e confirmadas por canais oficiais.</p>
+    </div>
+    <div class="benefit">
+      <div class="icon">🤝</div>
+      <h4>Comunidade solidária</h4>
+      <p>Um ecossistema de apoio mútuo entre todos os participantes.</p>
+    </div>
+    <div class="benefit">
+      <div class="icon">💸</div>
+      <h4>Baixa entrada</h4>
+      <p>Valor acessível para facilitar sua adesão e prosperidade.</p>
+    </div>
+    <div class="benefit">
+      <div class="icon">⚡</div>
+      <h4>Ajuda rápida</h4>
+      <p>Processo ágil e seguro para envio e recebimento de apoio.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* ======== SEÇÃO BENEFÍCIOS ======== */
+  #beneficios {
+    padding: 5rem 2rem;
+    background: linear-gradient(180deg, #000 0%, #020611 100%);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  #beneficios::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(0, 255, 200, 0.05), transparent 70%);
+    animation: rotateGlow 18s linear infinite;
+  }
+
+  .subtitle {
+    color: #00ffaa;
+    font-size: 2.3rem;
+    font-weight: 700;
+    text-shadow: 0 0 15px #00ffaa, 0 0 25px #00ccff;
+    margin-bottom: 3rem;
+    letter-spacing: 1px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 2rem;
+    position: relative;
+    z-index: 2;
+  }
+
+  .benefit {
+    background: rgba(0, 0, 0, 0.7);
+    border: 2px solid rgba(0, 255, 150, 0.3);
+    border-radius: 15px;
+    padding: 2rem 1.5rem;
+    transition: all 0.4s ease;
+    box-shadow: 0 0 15px rgba(0, 255, 150, 0.2), inset 0 0 10px rgba(0, 255, 150, 0.1);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .benefit:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 0 25px rgba(0, 255, 150, 0.4), 0 0 45px rgba(0, 200, 255, 0.4);
+    border-color: rgba(0, 255, 200, 0.6);
+  }
+
+  .benefit::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, rgba(0,255,170,0.1), rgba(0,255,255,0.1));
+    opacity: 0;
+    transition: opacity 0.5s ease;
+  }
+
+  .benefit:hover::before {
+    opacity: 1;
+  }
+
+  .icon {
+    font-size: 2.8rem;
+    color: #00ffaa;
+    text-shadow: 0 0 10px #00ffaa, 0 0 20px #00ccff;
+    background: rgba(0, 255, 255, 0.1);
+    border: 2px solid rgba(0, 255, 200, 0.4);
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 15px rgba(0, 255, 200, 0.3);
+    animation: pulseGlow 2s infinite alternate;
+  }
+
+  .benefit h4 {
+    color: #00e6ff;
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 0.8rem;
+    text-shadow: 0 0 8px #00ccff;
+  }
+
+  .benefit p {
+    color: #ccc;
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  /* ======== ANIMAÇÕES ======== */
+  @keyframes pulseGlow {
+    0% { box-shadow: 0 0 10px #00ffaa, 0 0 20px #00ccff; }
+    100% { box-shadow: 0 0 25px #00ffaa, 0 0 45px #00ccff; }
+  }
+
+  @keyframes rotateGlow {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
+  /* ======== RESPONSIVIDADE ======== */
+  @media (max-width: 768px) {
+    .subtitle {
+      font-size: 1.8rem;
+    }
+    .icon {
+      width: 60px;
+      height: 60px;
+      font-size: 2.2rem;
+    }
+  }
+</style>
+
+
+    <section id="depoimentos" class="section alt">
+  <h2 class="subtitle"> Depoimentos</h2>
+  <div class="depoimentos-grid">
+    
+    <div class="depo-card">
+      <div class="avatar">
+        <img src="https://i.ibb.co/kksvnbJ/ai-thumb-1.jpg" alt="Foto de participante 1">
+      </div>
+      <strong class="name">Patrícia O.</strong>
+      <p class="quote">"Com um valor acessível, pude receber a ajuda que precisava."</p>
+    </div>
+
+    <div class="depo-card">
+      <div class="avatar">
+        <img src="https://i.ibb.co/HDH6BLT6/ai-thumb-2.jpg" alt="Foto de participante 2">
+      </div>
+      <strong class="name">Ricardo M.</strong>
+      <p class="quote">"Rede organizada e transparente — apoio quando mais precisei."</p>
+    </div>
+
+  </div>
+</section>
+
+<style>
+  /* ======== DEPOIMENTOS ======== */
+  #depoimentos {
+    padding: 5rem 2rem;
+    text-align: center;
+    position: relative;
+    background: linear-gradient(180deg, #000, #010a0a);
+    overflow: hidden;
+  }
+
+  #depoimentos::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(0,255,200,0.05), transparent 70%);
+    animation: rotateGlow 25s linear infinite;
+  }
+
+  .subtitle {
+    color: #00ffaa;
+    font-size: 2.3rem;
+    font-weight: 700;
+    text-shadow: 0 0 15px #00ffaa, 0 0 25px #00ccff;
+    margin-bottom: 3rem;
+    letter-spacing: 1px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .depoimentos-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    position: relative;
+    z-index: 2;
+  }
+
+  .depo-card {
+    background: rgba(0, 0, 0, 0.7);
+    border: 2px solid rgba(0, 255, 150, 0.3);
+    border-radius: 15px;
+    padding: 2rem 1.5rem;
+    max-width: 320px;
+    color: #fff;
+    box-shadow: 0 0 15px rgba(0, 255, 150, 0.2), inset 0 0 10px rgba(0, 255, 255, 0.1);
+    transition: all 0.4s ease;
+    backdrop-filter: blur(6px);
+    animation: fadeInUp 1.2s ease;
+  }
+
+  .depo-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    border-color: rgba(0, 255, 200, 0.7);
+    box-shadow: 0 0 25px rgba(0, 255, 150, 0.4), 0 0 45px rgba(0, 200, 255, 0.3);
+  }
+
+  .avatar {
+    margin-bottom: 1rem;
+  }
+
+  .avatar img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #00ffaa;
+    box-shadow: 0 0 20px #00ffaa, 0 0 35px #00ccff;
+    animation: pulseGlow 2s infinite alternate;
+  }
+
+  .name {
+    display: block;
+    color: #00e6ff;
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+    text-shadow: 0 0 10px #00ccff;
+  }
+
+  .quote {
+    color: #ccc;
+    margin-top: 0.8rem;
+    font-size: 0.95rem;
+    font-style: italic;
+    line-height: 1.5;
+  }
+
+  /* ======== ANIMAÇÕES ======== */
+  @keyframes rotateGlow {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
+  @keyframes pulseGlow {
+    0% { box-shadow: 0 0 15px #00ffaa, 0 0 25px #00ccff; }
+    100% { box-shadow: 0 0 30px #00ffaa, 0 0 45px #00ccff; }
+  }
+
+  @keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(40px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ======== RESPONSIVIDADE ======== */
+  @media (max-width: 768px) {
+    .subtitle {
+      font-size: 1.9rem;
+    }
+
+    .depo-card {
+      max-width: 90%;
+    }
+
+    .avatar img {
+      width: 70px;
+      height: 70px;
+    }
+  }
+</style>
+
+
+    <section id="participar" class="section">
+  <h2 class="subtitle">🚀 Pronto para participar?</h2>
+
+  <div class="participar-card">
+    <ul class="steps-list">
+      <li>✅ Leia o regulamento disponível na seção de transparência.</li>
+      <li>💬 Envie uma mensagem no <strong>WhatsApp</strong> ou <strong>Telegram</strong> para confirmar sua intenção e receber instruções oficiais.</li>
+      <li>💸 Efetue a <strong>contribuição inicial</strong> conforme as instruções; confirme o envio pelo mesmo canal oficial.</li>
+      <li>📊 Acompanhe sua posição no ciclo pelo <strong>painel público</strong> e aguarde a vez de receber contribuições.</li>
+    </ul>
+
+    <div class="muted">
+      ⚠️ <strong>Importante:</strong> não solicitamos pagamentos em canais não oficiais.  
+      Guarde seus comprovantes e, em caso de dúvidas, use o chat oficial.
+    </div>
+
+    <div class="cta">
+      <a href="pagamento.html" class="btn btn-primary">Fazer Pagamento</a>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* ======== SEÇÃO PARTICIPAR ======== */
+  #participar {
+    padding: 5rem 2rem;
+    background: linear-gradient(180deg, #000 0%, #010a0a 100%);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  #participar::before {
+    content: '';
+    position: absolute;
+    top: -40%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(0,255,200,0.08), transparent 70%);
+    animation: rotateGlow 30s linear infinite;
+  }
+
+  .subtitle {
+    color: #00ffaa;
+    font-size: 2.4rem;
+    font-weight: 700;
+    text-shadow: 0 0 15px #00ffaa, 0 0 25px #00ccff;
+    margin-bottom: 3rem;
+    letter-spacing: 1px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .participar-card {
+    background: rgba(0, 0, 0, 0.75);
+    border: 2px solid rgba(0, 255, 150, 0.3);
+    border-radius: 15px;
+    padding: 2.5rem;
+    max-width: 650px;
+    margin: 0 auto;
+    color: #fff;
+    box-shadow: 0 0 20px rgba(0, 255, 150, 0.3), 0 0 35px rgba(0, 200, 255, 0.2);
+    backdrop-filter: blur(6px);
+    position: relative;
+    z-index: 2;
+    animation: fadeInUp 1.2s ease;
+    text-align: left;
+  }
+
+  .steps-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 1.5rem;
+  }
+
+  .steps-list li {
+    margin-bottom: 1rem;
+    padding-left: 5px;
+    font-size: 1.05rem;
+    color: #ccc;
+    line-height: 1.6;
+    transition: color 0.3s ease;
+  }
+
+  .steps-list li:hover {
+    color: #00ffaa;
+    text-shadow: 0 0 10px #00ffaa;
+  }
+
+  .muted {
+    font-size: 0.9rem;
+    color: #aaa;
+    line-height: 1.5;
+    border-top: 1px solid rgba(0, 255, 200, 0.2);
+    padding-top: 1rem;
+    margin-top: 1rem;
+    text-align: center;
+  }
+
+  .cta {
+    text-align: center;
+    margin-top: 2rem;
+  }
+
+  .btn-primary {
+    background: linear-gradient(90deg, #00ffaa, #00ccff);
+    border: none;
+    padding: 1rem 3rem;
+    color: #000;
+    font-weight: 700;
+    border-radius: 10px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 1.1rem;
+    box-shadow: 0 0 20px #00ffaa, 0 0 40px #00ccff;
+    transition: all 0.3s ease;
+  }
+
+  .btn-primary:hover {
+    background: linear-gradient(90deg, #00ccff, #00ffaa);
+    transform: scale(1.05);
+    box-shadow: 0 0 35px #00ffaa, 0 0 55px #00ccff;
+  }
+
+  /* ======== ANIMAÇÕES ======== */
+  @keyframes rotateGlow {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
+  @keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(40px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ======== RESPONSIVIDADE ======== */
+  @media (max-width: 768px) {
+    .subtitle {
+      font-size: 2rem;
+      text-align: center;
+    }
+
+    .participar-card {
+      padding: 2rem 1.5rem;
+      text-align: left;
+    }
+
+    .btn-primary {
+      width: 100%;
+    }
+  }
+</style>
+
+    <div id="perfil-container" style="display:none;align-items:center;gap:8px;margin-bottom:16px;">
+      <img id="perfil-img" src="https://ui-avatars.com/api/?name=Usuário" alt="Perfil" style="width:40px;height:40px;border-radius:50%;">
+      <span id="perfil-email"></span>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <strong>Rede da Prosperidade</strong>
+          <div style="margin-top:8px">Rede de apoio solidário — regulamento público e canais oficiais.</div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="copy">© <span id="year"></span> Rede da Prosperidade — Não somos empresa de investimentos</span>
+      </div>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+  <script>
+    // Adicione ao final do seu script de login
+    // filepath: c:\Users\biiel\OneDrive\Documentos\Site-cliente\Site\login.html
+    if (loginSucesso) {
+      window.location.href = "index.html";
+    }
+  </script>
+  <script src="script.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const email = localStorage.getItem('usuarioEmail');
+    const perfilContainer = document.getElementById('perfil-container');
+    const btnLogin = document.getElementById('btn-login');
+    const btnEntrarAgora = document.getElementById('btn-entrar-agora');
+
+    if (email) {
+      // Mostra perfil
+      perfilContainer.style.display = 'flex';
+      document.getElementById('perfil-email').textContent = email;
+      document.getElementById('perfil-img').src = `https://ui-avatars.com/api/?name=${encodeURIComponent(email)}`;
+
+      // Esconde botões de login
+      if (btnLogin) btnLogin.style.display = 'none';
+      if (btnEntrarAgora) btnEntrarAgora.style.display = 'none';
+
+      // Cria botão de sair
+      const btnLogout = document.createElement('button');
+      btnLogout.textContent = 'Sair';
+      btnLogout.classList.add('btn', 'btn-outline');
+      btnLogout.style.marginLeft = '8px';
+      btnLogout.addEventListener('click', function () {
+        localStorage.removeItem('usuarioEmail');
+        location.reload(); // Atualiza a página
+      });
+
+      // Adiciona botão ao container de perfil
+      perfilContainer.appendChild(btnLogout);
+
+      // Move o perfil para o menu (navbar)
+      const navList = document.querySelector('.nav ul');
+      if (navList && perfilContainer) {
+        navList.appendChild(perfilContainer);
+        perfilContainer.style.marginBottom = '0';
+      }
+    }
+  });
+</script>
+</body>
+</html>

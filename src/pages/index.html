@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rede da Prosperidade — Início</title>
+  <meta name="description" content="Uma nova dinâmica de prosperidade, criada pensando em você." />
+  <meta name="keywords" content="Renda extra,Afiliados,MLM,Prosperidade" />
+  <link rel="icon" href="https://rededaprosperidade.com/assets/images/logoIcon/favicon.png?v=1760651566">
+
+  <!-- Preconnect e dependências -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet" crossorigin="anonymous">
+
+  
+  <style>
+    :root{
+      --bg:#07070a;
+      --card:#0f1115;
+      --muted:#c6cad0;
+      --accent:#18d26e;
+      --primary:#246bff;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;background:linear-gradient(180deg,#050508, var(--bg));color:#fff;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;margin:0}
+    .navbar{background:transparent}
+    .site-header{backdrop-filter: blur(6px);position:sticky;top:0;z-index:1000}
+    .brand img{height:46px}
+    .nav-link{color:rgba(255,255,255,.9)}
+    .nav-link:hover{color:var(--accent)}
+    .hero{
+      padding:4.5rem 0;
+      display:grid;
+      grid-template-columns:1fr;
+      gap:1.5rem;
+      align-items:center;
+      text-align:center;
+    }
+    @media(min-width:992px){
+      .hero{grid-template-columns:1fr 520px;text-align:left;padding:6rem 0;gap:3rem}
+    }
+    .hero-card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border:1px solid rgba(255,255,255,0.03);
+      padding:2rem;border-radius:12px;
+      box-shadow:0 6px 24px rgba(0,0,0,0.45);
+    }
+    .hero h1{font-size:1.9rem;margin:0 0 .5rem;color:var(--accent);letter-spacing:1px}
+    .hero p{color:var(--muted);margin-bottom:1.25rem}
+    .cta-group .btn{min-width:160px}
+    .plans{padding:2.5rem 0}
+    .plan-card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.01));
+      border:1px solid rgba(255,255,255,.03);
+      padding:1.25rem;border-radius:12px;min-height:180px;
+    }
+    .plan-price{font-weight:700;font-size:1.5rem;color:var(--primary)}
+    .features-list{display:grid;gap:0.75rem}
+    footer{padding:2rem 0;color:var(--muted);border-top:1px solid rgba(255,255,255,.03);margin-top:2.5rem}
+    .floating-cta{position:fixed;right:18px;bottom:18px;z-index:1200;border-radius:999px;padding:12px 18px}
+    .cookies-banner{position:fixed;left:1rem;right:1rem;bottom:1rem;background:#0b0b0b;border:1px solid rgba(255,255,255,.04);padding:1rem;border-radius:.5rem;display:flex;gap:.75rem;align-items:center;justify-content:space-between;z-index:1300}
+    .muted{color:var(--muted)}
+    .accent{color:var(--accent)}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container navbar navbar-expand-lg navbar-dark py-3">
+      <a class="navbar-brand brand d-flex align-items-center" href="index.html" aria-label="Rede da Prosperidade — Início">
+        <img src="https://rededaprosperidade.com/assets/images/logoIcon/logo.png?v=1760651566" alt="Logo Rede da Prosperidade">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="planos.html">Planos</a></li>
+          <li class="nav-item"><a class="nav-link" href="https://linktr.ee/RedeDaProsperidade" target="_blank" rel="noopener">Redes</a></li>
+
+          <li class="nav-item dropdown ms-2">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Minha conta
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="perfil.html">Perfil</a></li>
+              <li><a class="dropdown-item" href="senha.html">Alterar senha</a></li>
+              <li><a class="dropdown-item" href="login.html">Entrar / Sair</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main container">
+    <section class="hero">
+      <div class="hero-card">
+        <h1>REDE DA PROSPERIDADE</h1>
+        <p>Uma nova dinâmica de prosperidade pensada para apoiar seu crescimento. Planos claros, comunidade ativa e suporte dedicado.</p>
+
+        <div class="d-flex flex-column flex-sm-row gap-2 cta-group">
+          <a class="btn btn-primary btn-lg" href="planos.html" role="button"><i class="fa-solid fa-box-open me-2"></i>Ver Planos</a>
+          <a class="btn btn-outline-light btn-lg" href="login.html" role="button"><i class="fa-solid fa-right-to-bracket me-2"></i>Entrar</a>
+        </div>
+
+        <div class="row mt-4 g-3">
+          <div class="col-6 col-md-4">
+            <div class="d-flex align-items-start gap-2">
+              <div class="bg-dark rounded-3 p-2"><i class="fa-solid fa-users accent"></i></div>
+              <div>
+                <div class="small muted">Comunidade</div>
+                <div class="fw-medium">Apoio e network</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4">
+            <div class="d-flex align-items-start gap-2">
+              <div class="bg-dark rounded-3 p-2"><i class="fa-solid fa-shield-halved accent"></i></div>
+              <div>
+                <div class="small muted">Segurança</div>
+                <div class="fw-medium">Dados e operações</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="d-flex align-items-start gap-2">
+              <div class="bg-dark rounded-3 p-2"><i class="fa-solid fa-chart-line accent"></i></div>
+              <div>
+                <div class="small muted">Resultados</div>
+                <div class="fw-medium">Crescimento sustentável</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center text-md-end">
+        <img src="https://rededaprosperidade.com/assets/images/logoIcon/logo.png?v=1760651566" alt="Ilustração" style="max-width:100%;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.6)">
+      </div>
+    </section>
+
+    <section class="plans">
+        <script>
+          // Bloqueia acesso direto às páginas de planos para usuários não autenticados.
+          (function() {
+            function isLoggedIn() {
+              try {
+                return localStorage.getItem('isLoggedIn') === 'true';
+              } catch (e) {
+                return false;
+              }
+            }
+  
+            function requireLogin(event, href) {
+              if (!isLoggedIn()) {
+                event.preventDefault();
+                // Salva destino e redireciona para login
+                try { localStorage.setItem('postLoginRedirect', href); } catch (e) {}
+                window.location.href = 'login.html';
+              }
+            }
+  
+            document.addEventListener('click', function(e) {
+              var el = e.target.closest && e.target.closest('a');
+              if (!el) return;
+              var href = el.getAttribute('href') || '';
+              // intercepta links que levam para páginas de planos
+              if (/planos(?:30|60|120)?\.html|^planos\.html$/.test(href)) {
+                requireLogin(e, href);
+              }
+            }, false);
+  
+            // Também intercepta formulários ou botões que possam navegar diretamente
+            // (caso futuras alterações usem JS para navegação)
+            var planButtons = document.querySelectorAll('a[href*="planos"]');
+            planButtons.forEach(function(btn) {
+              btn.addEventListener('click', function(e) {
+                var href = btn.getAttribute('href');
+                if (/planos(?:30|60|120)?\.html|^planos\.html$/.test(href)) {
+                  requireLogin(e, href);
+                }
+              });
+            });
+          })();
+        </script>
+      <div class="container">
+        <h2 class="h4 text-uppercase mb-4">Planos Populares</h2>
+        <div class="row g-3">
+          <div class="col-12 col-md-4">
+            <div class="plan-card">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <div>
+                  <h3 class="h6 mb-1">Plano Básico</h3>
+                  <div class="small muted">Entrada acessível</div>
+                </div>
+                <div class="plan-price">R$30</div>
+              </div>
+              <p class="muted small mb-3">Ideal para começar e conhecer a comunidade.</p>
+              <a href="planos30.html" class="btn btn-outline-light btn-sm">Escolher</a>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="plan-card">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <div>
+                  <h3 class="h6 mb-1">Plano Intermediário</h3>
+                  <div class="small muted">Maior alcance</div>
+                </div>
+                <div class="plan-price">R$60</div>
+              </div>
+              <p class="muted small mb-3">Recomendado para quem quer aumentar resultados.</p>
+              <a href="planos60.html" class="btn btn-outline-light btn-sm">Escolher</a>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="plan-card">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <div>
+                  <h3 class="h6 mb-1">Plano Premium</h3>
+                  <div class="small muted">Melhor retorno</div>
+                </div>
+                <div class="plan-price">R$120</div>
+              </div>
+              <p class="muted small mb-3">Para quem busca maximizar participação e lucro.</p>
+              <a href="planos120.html" class="btn btn-primary btn-sm">Escolher</a>
+            </div>
+          

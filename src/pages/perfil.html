@@ -1,0 +1,613 @@
+
+<!doctype html>
+<!-- AJUDA MUTUA DS 2.0
+DEV = @MATH
+SITE: https://designmp.net
+VERSÃO: 2.0
+DATA: 21/02/2024
+-->
+<html lang="pt" itemscope itemtype="http://schema.org/WebPage">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title> REDE DA PROSPERIDADE - Configurações Perfil</title>
+    <meta name="title" Content="REDE DA PROSPERIDADE - Configurações Perfil">
+
+    <meta name="description" content="Uma nova dinâmica de prosperidade, criada pensando apenas em você">
+    <meta name="keywords" content="MLM Matrix,Renda extra,Afiliados">
+    <link type="image/x-icon" href="https://rededaprosperidade.com/assets/images/logoIcon/favicon.png?v=1760655746" rel="shortcut icon">
+
+    
+    <link href="https://rededaprosperidade.com/assets/images/logoIcon/logo.png" rel="apple-touch-icon">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="REDE DA PROSPERIDADE - Configurações Perfil">
+    
+    <meta itemprop="name" content="REDE DA PROSPERIDADE - Configurações Perfil">
+    <meta itemprop="description" content="Uma nova dinâmica de prosperidade, criada pensando apenas em você">
+    <meta itemprop="image" content="https://rededaprosperidade.com/assets/images/default.png">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="HDS4 sistema de tabuleiro 3x1">
+    <meta property="og:description" content="Designmp.Net - Alterar esta descrição e dados em SEO">
+    <meta property="og:image" content="https://rededaprosperidade.com/assets/images/default.png" />
+    <meta property="og:image:type" content="png" />
+    <meta property="og:image:width" content="1180" />
+    <meta property="og:image:height" content="600" />
+    <meta property="og:url" content="https://rededaprosperidade.com/user/profile-setting">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- Bootstrap CSS -->
+    <style>
+        :root {
+            --texto: #00ff1e;
+            --fundo: #0d0c0c;
+            --cor-h1: #ffffff;
+            --primary: #0d0c0c;
+            --primeira: 041424;
+            --segunda: 041424;
+            --botao: #004cff;
+            --box: #000000;
+            --menu: #000000;
+            --card-bg: #071016;
+            --card-border: rgba(255,255,255,0.04);
+            --muted: #97a6b2;
+            --accent-grad: linear-gradient(90deg,#0066ff,#00d4ff);
+        }
+
+        .botao_flutuante {
+            position: fixed !important;
+            right: 20px !important;
+            top: 50% !important;
+            transform: translateY(-50%) !important;
+            z-index: 1000 !important;
+            padding: 15px 20px;
+            font-size: 16px;
+            border-radius: 50px;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+            display: inline-block !important;
+            width: auto !important;
+            white-space: nowrap;
+        }
+
+        /* Card e formulário do perfil */
+        .custom--card.profile-wrapper {
+            background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.18));
+            border: 1px solid var(--card-border);
+            border-radius: 14px;
+            padding: 0.5rem;
+            overflow: hidden;
+        }
+
+        .custom--card .card-body {
+            padding: 28px;
+        }
+
+        .profile-wrapper h2 {
+            color: #fff;
+            margin-top: 0;
+            margin-bottom: 12px;
+            font-size: 1.05rem;
+            font-weight: 700;
+        }
+
+        .form-label {
+            display: block;
+            font-weight: 600;
+            color: #e6eef7;
+            margin-bottom: 6px;
+        }
+
+        .contact-form-group .form-control,
+        .contact-form-group input.form-control,
+        .contact-form-group select.form-control {
+            background: rgba(255,255,255,0.02);
+            border: 1px solid rgba(255,255,255,0.04);
+            color: #e9f2ff;
+            padding: 10px 12px;
+            border-radius: 8px;
+            transition: box-shadow 0.18s ease, border-color 0.18s ease, transform 0.12s ease;
+        }
+
+        .contact-form-group .form-control:focus {
+            outline: none;
+            border-color: rgba(0,150,255,0.9);
+            box-shadow: 0 6px 20px rgba(2,6,23,0.45);
+            transform: translateY(-1px);
+        }
+
+        .input-group .form-control[readonly] {
+            background: rgba(255,255,255,0.01);
+            cursor: pointer;
+        }
+
+        .botao {
+            display: inline-block;
+            width: 100%;
+            padding: 10px 14px;
+            border-radius: 10px;
+            background: var(--accent-grad);
+            color: #fff !important;
+            font-weight: 700;
+            border: none;
+            text-align: center;
+            cursor: pointer;
+            transition: opacity 0.12s ease, transform 0.12s ease;
+        }
+
+        .botao:hover { opacity: 0.95; transform: translateY(-2px); }
+
+        .input-group .btn {
+            border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.04);
+            background: transparent;
+            color: #e9f2ff;
+        }
+
+        small {
+            color: var(--muted);
+            display: block;
+            margin-top: 8px;
+        }
+
+        /* Pequenos ajustes responsivos */
+        @media (max-width: 576px) {
+            .custom--card .card-body { padding: 16px; }
+            .form-label { font-size: 0.95rem; }
+            .botao { padding: 10px; }
+        }
+    </style>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta name="csrf-token" content="krUbveZO5abTbEanObAgzBshXsgwqDFY7HQ5DKgd">
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/global/css/line-awesome.min.css" />
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/templates/basic/css/animate.css">
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/templates/basic/css/magnific-popup.css">
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/templates/basic/css/owl.min.css">
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/templates/basic/css/odometer.css">
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/templates/basic/css/nice-select.css">
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/templates/basic/css/main.css?1760655746">
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/templates/basic/css/custom.css?1760655746">
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/templates/basic/css/flaticon.css">
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/templates/basic/css/animate.min.css">
+
+    
+    </head>
+
+<body>
+
+    
+    <div class="overlay"></div>
+
+        <header class="header">
+    <div class="main-navigation">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="nav-brand" href="index.html">
+                    <img src="https://rededaprosperidade.com/assets/images/logoIcon/logo.png" class="img-fluid" width="150"
+                        height="50" alt="logo">
+                </a>
+                <div class="">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main_nav"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="toggle"><i class="fa-solid fa-bars text-white"></i></span>
+                    </button>
+                </div>
+                <div class="collapse1 navbar-collapse" id="main_nav">
+                    <ul class="navbar-nav ms-auto">
+                        
+                                                    </li>
+                                                                                                            <li class="nav-item">
+                                    <a class="nav-link" href="https://linktr.ee/RedeDaProsperidade">Redes Sociais</a>
+                                </li>
+                                                                            <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#"
+                                data-bs-toggle="dropdown">Minha conta                            </a>
+                            <ul class="dropdown-menu fade-up">
+                                <li>
+                                    <a class="dropdown-item"
+                                        href="https://rededaprosperidade.com/user/profile-setting">Meu Perfil</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="https://rededaprosperidade.com/user/referral/users"> Meus Indicados                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="https://rededaprosperidade.com/user/meulogin"> Meus Logins                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="https://rededaprosperidade.com/user/twofactor">2FA</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item"
+                                        href="https://rededaprosperidade.com/user/change-password">Alterar Senha</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="https://rededaprosperidade.com/ticket">Ticket</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="https://rededaprosperidade.com/user/logout">Sair</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <div class="header-bar ml-2 ml-md-4">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+</header>
+            <div class="padding-top padding-bottom">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="custom--card profile-wrapper">
+                        <div class="card-body">
+                            
+
+                            <form class="register" action="https://rededaprosperidade.com/user/profile-setting" method="post"
+                                enctype="multipart/form-data">
+                                <input type="hidden" name="_token" value="krUbveZO5abTbEanObAgzBshXsgwqDFY7HQ5DKgd">                                <input type="hidden" name="tipo" value="">
+                                <input type="hidden" name="wallet" value="">
+                                <div class="row">
+                                    <div class="contact-form-group col-sm-6 ">
+                                        <label class="form-label">Nome</label>
+                                        <input class="form-control" type="text" name="firstname"
+                                            value="Robson" required>
+                                    </div>
+                                    <div class="contact-form-group  col-sm-6">
+                                        <label class="form-label">Sobrenome</label>
+                                        <input class="form-control" type="text" name="lastname"
+                                            value="Vaz" required>
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="contact-form-group  col-sm-6">
+                                        <label class="form-label">E-mail</label>
+                                        <input name="email" class="form-control" value="prosperidadefinanceira2018@gmail.com" readonly>
+                                    </div>
+                                    <div class="contact-form-group  col-sm-6">
+                                        <label class="form-label">Celular</label>
+                                        <input name="mobile" class="form-control" value="+5511937200809">
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <h2> Mercado Pago </h2>
+                                    <div class="col-sm-6 mt-3">
+                                        <label class="form-label">Criar APP</label>
+                                        <a href="https://www.mercadopago.com.br/developers/panel/app/create-app"
+                                            target="_blank" class="btn btn-outline-primary">
+                                            Criar APP Mercado Pago                                        </a>
+                                    </div>
+
+                                    <div class="contact-form-group col-sm-6 mt-3">
+                                        <label class="form-label">Site do negócio</label>
+                                        <div class="input-group">
+                                            <input id="siteUrl" class="form-control" value="https://rededaprosperidade.com" readonly>
+                                            <button class="btn btn-outline-secondary" type="button"
+                                                onclick="copySiteUrl('siteUrl')">
+                                                Copiar                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <div class="contact-form-group col-sm-12 mt-3">
+                                        <label class="form-label">Webhook/IPN</label>
+                                        <div class="input-group">
+                                            <input id="webhook" class="form-control"
+                                                value="https://rededaprosperidade.com/mercadopago/notificar" readonly>
+                                            <button class="btn btn-outline-secondary" type="button"
+                                                onclick="copySiteUrl('webhook')">
+                                                Copiar                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <div class="contact-form-group col-sm-6">
+                                        <label class="form-label">Access Token</label>
+                                        <input name="token_mp" class="form-control" value="">
+                                    </div>
+                                    <div class="contact-form-group col-sm-6">
+                                        <label class="form-label">User ID</label>
+                                        <input name="mp_user_id" class="form-control" value="">
+                                    </div>
+
+                                    <small class="mt-2">Preencha corretamente ambos os campos para ativar a automação via
+                                        PIX da sua doação</small>
+                                </div>
+
+
+                                <div class="row">
+                                    <h2>Carteiras manuais</h2>
+                                    <div class="contact-form-group col-sm-6">
+                                        <label class="form-label">Wallet</label>
+                                        <input class="form-control" type="text" name="wallet"
+                                            value="">
+                                    </div>
+                                    <div class="contact-form-group  col-sm-6">
+                                        <label class="form-label">Tipo da Wallet</label>
+                                                                                <select class="form-control custom-select" name="tipo">
+                                                                                            
+                                                <option                                                     value="PIX CPF">
+                                                    PIX CPF
+                                                </option>
+                                                                                            
+                                                <option                                                     value="PIX E-mail">
+                                                    PIX E-mail
+                                                </option>
+                                                                                            
+                                                <option                                                     value="PIX Celular">
+                                                    PIX Celular
+                                                </option>
+                                                                                            
+                                                <option  selected                                                     value="PIX Chave">
+                                                    PIX Chave
+                                                </option>
+                                            
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="contact-form-group">
+                                    <button type="submit" class="botao w-100">Salvar</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <style>
+        .img-fluid {
+            border-radius: 50%;
+        }
+    </style>
+    <a href="#" id="scroll-top"><i class="far fa-long-arrow-up"></i></a>
+
+            
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://rededaprosperidade.com/assets/global/js/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- magnific popup plugin -->
+    <script src="https://rededaprosperidade.com/assets/templates/basic/js/magnific-popup.min.js"></script>
+    <script src="https://rededaprosperidade.com/assets/templates/basic/js/wow.min.js"></script>
+    <script src="https://rededaprosperidade.com/assets/templates/basic/js/owl.min.js"></script>
+    <script src="https://rededaprosperidade.com/assets/templates/basic/js/odometer.min.js"></script>
+    <script src="https://rededaprosperidade.com/assets/templates/basic/js/viewport.jquery.js"></script>
+    <script src="https://rededaprosperidade.com/assets/templates/basic/js/nice-select.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/js/all.min.js"
+        integrity="sha512-uKQ39gEGiyUJl4AI6L+ekBdGKpGw4xJ55+xyJG7YFlJokPNYegn9KwQ3P8A7aFQAUtUsAQHep+d/lrGqrbPIDQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <!-- dashboard custom js -->
+    <script src="https://rededaprosperidade.com/assets/templates/basic/js/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/web3@1.5.2/dist/web3.min.js"></script>
+    <script src="https://rededaprosperidade.com/assets/templates/basic/js/metamask.js?1760655746"></script>
+
+
+    
+        <script>
+        function copySiteUrl(elementId) {
+            const copyText = document.getElementById(elementId);
+            const copyButton = event.currentTarget;
+
+            copyText.select();
+            copyText.setSelectionRange(0, 99999);
+            document.execCommand("copy");
+
+            // Save the original button text
+            const originalText = copyButton.innerHTML;
+
+            // Change to "Copied!"
+            copyButton.innerHTML = "Copiado!";
+
+            // Return to original text after 2 seconds
+            setTimeout(() => {
+                copyButton.innerHTML = originalText;
+            }, 2000);
+        }
+        document.getElementById('flexSwitchCheckChecked').addEventListener('change', function() {
+            document.getElementById('privado').value = this.checked ? '1' : '2';
+        });
+    </script>
+
+    
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/global/css/iziToast.min.css">
+<script src="https://rededaprosperidade.com/assets/global/js/iziToast.min.js"></script>
+
+<script>
+    "use strict";
+    function notify(status,message) {
+        iziToast[status]({
+            message: message,
+            position: "topRight"
+        });
+    }
+</script>
+
+    <!--
+    <div class="modal fade" id="demoModal" tabindex="-1" aria-labelledby="demoModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="demoModalLabel">Bem-vindo à demo</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div>
+                        <h2>A Plataforma Definitiva para Modelos de Negócios de Ajuda Mútua</h2>
+
+                        <p>Descubra a solução mais inovadora e confiável do mercado: <strong>DS</strong>, a plataforma
+                            que
+                            redefine o conceito de ajuda mútua e colaboração. Desenvolvida com tecnologia de ponta,
+                            diretamente pelos melhores especialistas do setor, a DS oferece um ambiente seguro, sem
+                            código
+                            malicioso, e é constantemente atualizada para garantir a melhor experiência possível para
+                            seus
+                            usuários.</p>
+                        <ul>
+                            <li><h3>Modelos de Negócio Flexíveis:</h3>
+                                <p>A DS oferece três modelos de negócio exclusivos para atender às suas necessidades
+                                    estratégicas:</p>
+                                <ul>
+                                    <li>8 Doadores</li>
+                                    <li>4 Doadores</li>
+                                    <li>2 Doadores</li>
+                                    <li>Fila única, definda as doações</li>
+                                </ul>
+                                <p>E estamos apenas começando! Novos modelos estão em desenvolvimento, permitindo que
+                                    você
+                                    escolha aquele que melhor se adapta ao seu objetivo ou utilize vários
+                                    simultaneamente,
+                                    configurados em fases distintas para maximizar resultados.</p>
+                            </li>
+
+                            <li><h3>Resultados Comprovados:</h3>
+                                <p>Nossos clientes já alcançaram marcos impressionantes. Alguns ultrapassaram
+                                    <strong>milhões em movimentações</strong>, com o maior case de sucesso registrado
+                                    atingindo
+                                    <strong>35 milhões de reais</strong>. Esses números refletem não apenas a eficiência
+                                    da
+                                    plataforma, mas também o potencial de crescimento que ela oferece.
+                                </p>
+                            </li>
+
+                            <li><h3>Segurança e Confiabilidade:</h3>
+                                <p>A DS foi projetada com foco total na segurança dos dados e transparência operacional.
+                                    Todas as transações são protegidas por tecnologia avançada, garantindo que sua
+                                    operação
+                                    seja segura e confiável.</p>
+                            </li>
+
+                            <li><h3>Atualizações Constantes:</h3>
+                                <p>Estamos comprometidos em melhorar continuamente a plataforma. Com atualizações
+                                    frequentes, adicionamos novos recursos, otimizamos a performance e garantimos que
+                                    você
+                                    sempre tenha acesso às ferramentas mais modernas do mercado.</p>
+                            </li>
+                        </ul>
+
+                        <p><h3>Sua Jornada de Sucesso Começa Aqui</h3><br>
+                            Seja qual for o seu objetivo, a DS está pronta para ajudá-lo a alcançar o próximo nível.
+                            Seja
+                            através de nossos modelos de negócio flexíveis, nossa interface intuitiva ou nosso suporte
+                            dedicado, estamos aqui para garantir que sua experiência seja simples, eficiente e
+                            lucrativa.
+                        </p>
+
+                        <p style="font-size: 18px; font-weight: bold;">"Conte com a melhor plataforma de ajuda mútua.
+                            Conte
+                            com o DS."</p>
+
+                            <div class="alert alert-success">
+                                <h2>Demo</h2>
+                                <strong>Login: </strong> admin <br>
+                                <strong>Senha: </strong> admin <br>
+                                <strong>Link: </strong><a href="https://hds4.designmp.net/admin"> https://hds4.designmp.net/admin </a> <br>
+                            </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Exibir a modal automaticamente ao carregar a página
+        document.addEventListener("DOMContentLoaded", function() {
+            // Verifica se a modal já foi fechada na sessão atual
+            if (!sessionStorage.getItem("demoModalClosed")) {
+                // Inicializa a modal
+                var modalElement = document.getElementById("demoModal");
+                var modal = new bootstrap.Modal(modalElement);
+
+                // Exibe a modal
+                modal.show();
+            }
+        });
+
+        // Registra o fechamento da modal na sessionStorage
+        document.getElementById("demoModal").addEventListener("hidden.bs.modal", function() {
+            sessionStorage.setItem("demoModalClosed", true);
+        });
+    </script>
+-->
+
+    
+
+    <script>
+        function acceptCookies() {
+            var cookiesNotification = document.querySelector('.cookies-notification');
+            cookiesNotification.style.display = 'none';
+            setTimeout(function() {
+                cookiesNotification.style.display = 'none';
+            }, 2000);
+            setTimeout(function() {
+                $('.ccookies-notification').removeClass('hide')
+            }, 2000);
+        }
+        (function($) {
+            "use strict";
+            document.querySelectorAll('.idioma').forEach(function(element) {
+                element.addEventListener('click', function() {
+                    const langCode = this.getAttribute('data-value');
+                    window.location.href = "https://rededaprosperidade.com/change/" + langCode;
+                });
+            });
+
+
+            var inputElements = $('input,select');
+            $.each(inputElements, function(index, element) {
+                element = $(element);
+                var type = element.attr('type');
+                if (type != 'checkbox') {
+                    element.closest('.contact-form-group').find('label').attr('for', element.attr('name'));
+                    element.attr('id', element.attr('name'))
+                }
+            });
+
+            $('.policy').on('click', function() {
+                $.get('https://rededaprosperidade.com/cookie/accept', function(response) {
+                    $('.fixed-bottom.cookies-notification').addClass('d-none');
+                });
+            });
+
+            setTimeout(function() {
+                $('.cookies-card').removeClass('hide')
+            }, 2000);
+
+            $.each($('input, select, textarea'), function(i, element) {
+                if (element.hasAttribute('required') && $(element).attr('type') != 'checkbox') {
+                    $(element).closest('.contact-form-group').find('label').addClass('required');
+                    $(element).closest('.form-group').find('label').addClass('required');
+                }
+            });
+
+            $('.showFilterBtn').on('click', function() {
+                $('.responsive-filter-card').slideToggle();
+            });
+
+            Array.from(document.querySelectorAll('table')).forEach(table => {
+                let heading = table.querySelectorAll('thead tr th');
+                Array.from(table.querySelectorAll('tbody tr')).forEach((row) => {
+                    Array.from(row.querySelectorAll('td')).forEach((colum, i) => {
+                        colum.setAttribute('data-label', heading[i].innerText)
+                    });
+                });
+            });
+
+        })(jQuery);
+    </script>
+
+</body>
+
+</html>

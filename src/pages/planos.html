@@ -1,0 +1,509 @@
+
+<!doctype html>
+<!-- AJUDA MUTUA DS 2.0
+DEV = @MATH
+SITE: https://designmp.net
+VERSÃO: 2.0
+DATA: 21/02/2024
+-->
+<html lang="pt" itemscope itemtype="http://schema.org/WebPage">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title> REDE DA PROSPERIDADE - Planos</title>
+    <meta name="title" Content="REDE DA PROSPERIDADE - Planos">
+
+    <meta name="description" content="Uma nova dinâmica de prosperidade, criada pensando apenas em você">
+    <meta name="keywords" content="MLM Matrix,Renda extra,Afiliados">
+    <link type="image/x-icon" href="https://rededaprosperidade.com/assets/images/logoIcon/favicon.png?v=1760655624" rel="shortcut icon">
+
+    
+    <link href="https://rededaprosperidade.com/assets/images/logoIcon/logo.png" rel="apple-touch-icon">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="REDE DA PROSPERIDADE - Planos">
+    
+    <meta itemprop="name" content="REDE DA PROSPERIDADE - Planos">
+    <meta itemprop="description" content="Uma nova dinâmica de prosperidade, criada pensando apenas em você">
+    <meta itemprop="image" content="https://rededaprosperidade.com/assets/images/default.png">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="HDS4 sistema de tabuleiro 3x1">
+    <meta property="og:description" content="Designmp.Net - Alterar esta descrição e dados em SEO">
+    <meta property="og:image" content="https://rededaprosperidade.com/assets/images/default.png" />
+    <meta property="og:image:type" content="png" />
+    <meta property="og:image:width" content="1180" />
+    <meta property="og:image:height" content="600" />
+    <meta property="og:url" content="https://rededaprosperidade.com/planos">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- Bootstrap CSS -->
+    <style>
+        :root {
+            --texto: #00ff1e;
+            --fundo: #0d0c0c;
+            --cor-h1: #ffffff;
+            --primary: #0d0c0c;
+            --primeira: 041424;
+            --segunda: 041424;
+            --botao: #004cff;
+            --box: #000000;
+            --menu: #000000;
+            --card-bg: #0f1720;
+            --card-accent: linear-gradient(135deg, #ff6a00, #ee0979);
+            --muted: #9aa4b2;
+        }
+
+        .botao_flutuante {
+            position: fixed !important;
+            right: 20px !important;
+            top: 50% !important;
+            transform: translateY(-50%) !important;
+            z-index: 1000 !important;
+            padding: 15px 20px;
+            font-size: 16px;
+            border-radius: 50px;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+            display: inline-block !important;
+            /* Evita que o botão ocupe 100% da largura */
+            width: auto !important;
+            /* Garante que o tamanho se ajuste ao conteúdo */
+            white-space: nowrap;
+            /* Evita que o texto quebre */
+        }
+
+        /* Estilos para os cards de planos - mantém todo o conteúdo e links intactos */
+        .plan-card {
+            background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.25));
+            border: 1px solid rgba(255,255,255,0.03);
+            border-radius: 12px;
+            padding: 20px;
+            margin: 12px 0;
+            color: #fff;
+            transition: transform 0.22s ease, box-shadow 0.22s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+            min-height: 280px;
+        }
+
+        .plan-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+        }
+
+        .plan-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 12px;
+        }
+
+        .plan-icon {
+            width: 72px;
+            height: 72px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            border-radius: 50%;
+            background: var(--card-accent);
+            box-shadow: 0 6px 18px rgba(238,9,121,0.18);
+        }
+
+        .plan-title {
+            font-size: 1.25rem;
+            margin: 0;
+            color: #fff;
+            font-weight: 700;
+        }
+
+        .plan-price {
+            font-size: 1.1rem;
+            color: var(--texto);
+            margin: 8px 0 16px 0;
+            font-weight: 700;
+        }
+
+        .plan-price .amount {
+            font-size: 1.35rem;
+            letter-spacing: 0.5px;
+        }
+
+        .plan-action {
+            margin-top: auto; /* empurra o botão para o final do card */
+        }
+
+        .pay-btn {
+            display: inline-block;
+            background: linear-gradient(90deg,#0066ff,#00d4ff);
+            color: #fff !important;
+            padding: 10px 14px;
+            border-radius: 8px;
+            text-decoration: none !important;
+            font-weight: 700;
+            border: none;
+        }
+
+        .pay-btn:hover {
+            opacity: 0.95;
+            text-decoration: none;
+        }
+
+        /* Ajustes responsivos menores */
+        @media (max-width: 767px) {
+            .plan-header { gap: 12px; }
+            .plan-icon { width: 60px; height: 60px; }
+        }
+    </style>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta name="csrf-token" content="krUbveZO5abTbEanObAgzBshXsgwqDFY7HQ5DKgd">
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/global/css/line-awesome.min.css" />
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/templates/basic/css/animate.css">
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/templates/basic/css/magnific-popup.css">
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/templates/basic/css/owl.min.css">
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/templates/basic/css/odometer.css">
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/templates/basic/css/nice-select.css">
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/templates/basic/css/main.css?1760655624">
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/templates/basic/css/custom.css?1760655624">
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/templates/basic/css/flaticon.css">
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/templates/basic/css/animate.min.css">
+
+    
+    </head>
+
+<body>
+
+    
+    <div class="overlay"></div>
+
+        <header class="header">
+        <div class="main-navigation">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container">
+                    <a class="nav-brand" href="index.html">
+                        <img src="https://rededaprosperidade.com/assets/images/logoIcon/logo.png?v=1760655624"
+                            class="img-fluid" width="150" height="50" alt="logo">
+                    </a>
+                    <div class="mobile-menu-right">
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#main_nav" aria-expanded="false" aria-label="Toggle navigation">
+                            <i class="fa-solid fa-bars"></i>
+                        </button>
+                    </div>
+                    <div class="collapse1 navbar-collapse" id="main_nav">
+                        <ul class="navbar-nav ms-auto">
+                                              <li class="nav-item">
+                                    <a class="nav-link" href="https://linktr.ee/RedeDaProsperidade">Redes Sociais</a>
+                                </li>
+                                                                                        <li class="nav-item"><a class="nav-link"
+                                        href="planos.html">Planos</a></li>
+                                                    </ul>
+                        <div class="header-nav-right">
+                            <div class="header-btn">
+                                                                                                    <li class="nav-item">
+                                        <a class="theme-btn" href="login.html"><i
+                                                class="fa-solid fa-right-to-bracket"></i> Painel</a>
+                                    </li>
+                                                            </div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+                    <main class="main-content">
+                                <div class="feature-area pt-120 pb-120 planos">
+    <div class="container">
+        <div class="feature-area-wrapper">
+            <div class="col-lg-6 mx-auto">
+                <div class="site-heading text-center">
+                    <span class="titulo">Planos</span>
+                    <p>Os melhores planos para você obter doações</p>
+                </div>
+            </div>
+            <div id="generic_price_table">
+                <section>
+                    <div class="container">
+                        <div class="row">
+ <!-- Inclua isso no <head> do seu HTML, se ainda não tiver -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+<!-- Plano 1 -->
+<div class="col-lg-4 col-md-6">
+    <div class="plan-card">
+        <div class="plan-header">
+            <div class="plan-icon text-center" style="background: linear-gradient(135deg, #ff6a00, #ee0979); padding: 20px; border-radius: 50%; box-shadow: 0 0 15px rgba(0,0,0,0.3);">
+                <i class="fas fa-money-bill-wave" style="font-size: 50px; color: #ffffff;"></i>
+            </div>
+            <h3 class="plan-title">Plano 1</h3>
+        </div>
+        <div class="plan-price">
+            <span class="currency"></span>
+            <span class="amount">BRL30,00</span>
+        </div>
+        <div class="plan-action text-center">
+            <a href="planos30.html" class="botao w-100 pay-btn">Entrar</a>
+        </div>
+    </div>
+</div>
+
+<!-- Plano 2 -->
+<div class="col-lg-4 col-md-6">
+    <div class="plan-card">
+        <div class="plan-header">
+            <div class="plan-icon text-center" style="background: linear-gradient(135deg, #ff6a00, #ee0979); padding: 20px; border-radius: 50%; box-shadow: 0 0 15px rgba(0,0,0,0.3);">
+                <i class="fas fa-money-bill-wave" style="font-size: 50px; color: #ffffff;"></i>
+            </div>
+            <h3 class="plan-title">Plano 2</h3>
+        </div>
+        <div class="plan-price">
+            <span class="currency"></span>
+            <span class="amount">BRL60,00</span>
+        </div>
+        <div class="plan-action text-center">
+            <a href="planos60.html" class="botao w-100 pay-btn">Entrar</a>
+        </div>
+    </div>
+</div>
+
+<!-- Plano 3 -->
+<div class="col-lg-4 col-md-6">
+    <div class="plan-card">
+        <div class="plan-header">
+            <div class="plan-icon text-center" style="background: linear-gradient(135deg, #ff6a00, #ee0979); padding: 20px; border-radius: 50%; box-shadow: 0 0 15px rgba(0,0,0,0.3);">
+                <i class="fas fa-money-bill-wave" style="font-size: 50px; color: #ffffff;"></i>
+            </div>
+            <h3 class="plan-title">Plano 3</h3>
+        </div>
+        <div class="plan-price">
+            <span class="currency"></span>
+            <span class="amount">BRL120,00</span>
+        </div>
+        <div class="plan-action text-center">
+            <a href="planos120.html" class="botao w-100 pay-btn">Entrar</a>
+        </div>
+    </div>
+</div>
+            
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://rededaprosperidade.com/assets/global/js/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- magnific popup plugin -->
+    <script src="https://rededaprosperidade.com/assets/templates/basic/js/magnific-popup.min.js"></script>
+    <script src="https://rededaprosperidade.com/assets/templates/basic/js/wow.min.js"></script>
+    <script src="https://rededaprosperidade.com/assets/templates/basic/js/owl.min.js"></script>
+    <script src="https://rededaprosperidade.com/assets/templates/basic/js/odometer.min.js"></script>
+    <script src="https://rededaprosperidade.com/assets/templates/basic/js/viewport.jquery.js"></script>
+    <script src="https://rededaprosperidade.com/assets/templates/basic/js/nice-select.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/js/all.min.js"
+        integrity="sha512-uKQ39gEGiyUJl4AI6L+ekBdGKpGw4xJ55+xyJG7YFlJokPNYegn9KwQ3P8A7aFQAUtUsAQHep+d/lrGqrbPIDQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <!-- dashboard custom js -->
+    <script src="https://rededaprosperidade.com/assets/templates/basic/js/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/web3@1.5.2/dist/web3.min.js"></script>
+
+
+    
+    
+    
+    <link rel="stylesheet" href="https://rededaprosperidade.com/assets/global/css/iziToast.min.css">
+<script src="https://rededaprosperidade.com/assets/global/js/iziToast.min.js"></script>
+
+<script>
+    "use strict";
+    function notify(status,message) {
+        iziToast[status]({
+            message: message,
+            position: "topRight"
+        });
+    }
+</script>
+
+    <!--
+    <div class="modal fade" id="demoModal" tabindex="-1" aria-labelledby="demoModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="demoModalLabel">Bem-vindo à demo</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div>
+                        <h2>A Plataforma Definitiva para Modelos de Negócios de Ajuda Mútua</h2>
+
+                        <p>Descubra a solução mais inovadora e confiável do mercado: <strong>DS</strong>, a plataforma
+                            que
+                            redefine o conceito de ajuda mútua e colaboração. Desenvolvida com tecnologia de ponta,
+                            diretamente pelos melhores especialistas do setor, a DS oferece um ambiente seguro, sem
+                            código
+                            malicioso, e é constantemente atualizada para garantir a melhor experiência possível para
+                            seus
+                            usuários.</p>
+                        <ul>
+                            <li><h3>Modelos de Negócio Flexíveis:</h3>
+                                <p>A DS oferece três modelos de negócio exclusivos para atender às suas necessidades
+                                    estratégicas:</p>
+                                <ul>
+                                    <li>8 Doadores</li>
+                                    <li>4 Doadores</li>
+                                    <li>2 Doadores</li>
+                                    <li>Fila única, definda as doações</li>
+                                </ul>
+                                <p>E estamos apenas começando! Novos modelos estão em desenvolvimento, permitindo que
+                                    você
+                                    escolha aquele que melhor se adapta ao seu objetivo ou utilize vários
+                                    simultaneamente,
+                                    configurados em fases distintas para maximizar resultados.</p>
+                            </li>
+
+                            <li><h3>Resultados Comprovados:</h3>
+                                <p>Nossos clientes já alcançaram marcos impressionantes. Alguns ultrapassaram
+                                    <strong>milhões em movimentações</strong>, com o maior case de sucesso registrado
+                                    atingindo
+                                    <strong>35 milhões de reais</strong>. Esses números refletem não apenas a eficiência
+                                    da
+                                    plataforma, mas também o potencial de crescimento que ela oferece.
+                                </p>
+                            </li>
+
+                            <li><h3>Segurança e Confiabilidade:</h3>
+                                <p>A DS foi projetada com foco total na segurança dos dados e transparência operacional.
+                                    Todas as transações são protegidas por tecnologia avançada, garantindo que sua
+                                    operação
+                                    seja segura e confiável.</p>
+                            </li>
+
+                            <li><h3>Atualizações Constantes:</h3>
+                                <p>Estamos comprometidos em melhorar continuamente a plataforma. Com atualizações
+                                    frequentes, adicionamos novos recursos, otimizamos a performance e garantimos que
+                                    você
+                                    sempre tenha acesso às ferramentas mais modernas do mercado.</p>
+                            </li>
+                        </ul>
+
+                        <p><h3>Sua Jornada de Sucesso Começa Aqui</h3><br>
+                            Seja qual for o seu objetivo, a DS está pronta para ajudá-lo a alcançar o próximo nível.
+                            Seja
+                            através de nossos modelos de negócio flexíveis, nossa interface intuitiva ou nosso suporte
+                            dedicado, estamos aqui para garantir que sua experiência seja simples, eficiente e
+                            lucrativa.
+                        </p>
+
+                        <p style="font-size: 18px; font-weight: bold;">"Conte com a melhor plataforma de ajuda mútua.
+                            Conte
+                            com o DS."</p>
+
+                            <div class="alert alert-success">
+                                <h2>Demo</h2>
+                                <strong>Login: </strong> admin <br>
+                                <strong>Senha: </strong> admin <br>
+                                <strong>Link: </strong><a href="https://hds4.designmp.net/admin"> https://hds4.designmp.net/admin </a> <br>
+                            </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Exibir a modal automaticamente ao carregar a página
+        document.addEventListener("DOMContentLoaded", function() {
+            // Verifica se a modal já foi fechada na sessão atual
+            if (!sessionStorage.getItem("demoModalClosed")) {
+                // Inicializa a modal
+                var modalElement = document.getElementById("demoModal");
+                var modal = new bootstrap.Modal(modalElement);
+
+                // Exibe a modal
+                modal.show();
+            }
+        });
+
+        // Registra o fechamento da modal na sessionStorage
+        document.getElementById("demoModal").addEventListener("hidden.bs.modal", function() {
+            sessionStorage.setItem("demoModalClosed", true);
+        });
+    </script>
+-->
+
+    
+
+    <script>
+        function acceptCookies() {
+            var cookiesNotification = document.querySelector('.cookies-notification');
+            cookiesNotification.style.display = 'none';
+            setTimeout(function() {
+                cookiesNotification.style.display = 'none';
+            }, 2000);
+            setTimeout(function() {
+                $('.ccookies-notification').removeClass('hide')
+            }, 2000);
+        }
+        (function($) {
+            "use strict";
+            document.querySelectorAll('.idioma').forEach(function(element) {
+                element.addEventListener('click', function() {
+                    const langCode = this.getAttribute('data-value');
+                    window.location.href = "https://rededaprosperidade.com/change/" + langCode;
+                });
+            });
+
+
+            var inputElements = $('input,select');
+            $.each(inputElements, function(index, element) {
+                element = $(element);
+                var type = element.attr('type');
+                if (type != 'checkbox') {
+                    element.closest('.contact-form-group').find('label').attr('for', element.attr('name'));
+                    element.attr('id', element.attr('name'))
+                }
+            });
+
+            $('.policy').on('click', function() {
+                $.get('https://rededaprosperidade.com/cookie/accept', function(response) {
+                    $('.fixed-bottom.cookies-notification').addClass('d-none');
+                });
+            });
+
+            setTimeout(function() {
+                $('.cookies-card').removeClass('hide')
+            }, 2000);
+
+            $.each($('input, select, textarea'), function(i, element) {
+                if (element.hasAttribute('required') && $(element).attr('type') != 'checkbox') {
+                    $(element).closest('.contact-form-group').find('label').addClass('required');
+                    $(element).closest('.form-group').find('label').addClass('required');
+                }
+            });
+
+            $('.showFilterBtn').on('click', function() {
+                $('.responsive-filter-card').slideToggle();
+            });
+
+            Array.from(document.querySelectorAll('table')).forEach(table => {
+                let heading = table.querySelectorAll('thead tr th');
+                Array.from(table.querySelectorAll('tbody tr')).forEach((row) => {
+                    Array.from(row.querySelectorAll('td')).forEach((colum, i) => {
+                        colum.setAttribute('data-label', heading[i].innerText)
+                    });
+                });
+            });
+
+        })(jQuery);
+    </script>
+
+</body>
+
+</html>
